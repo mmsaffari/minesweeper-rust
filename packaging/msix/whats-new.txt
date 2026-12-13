@@ -7,6 +7,10 @@
 # empty "What's new" (and a warning in the run), never with old text. Plain text, at most
 # 1500 characters per version; blank lines are kept.
 
+1.5.1
+
+Maintenance update: updated components behind the scenes. The game itself is unchanged.
+
 1.5.0
 
 Maintenance update: updated components behind the scenes. The game itself is unchanged.
